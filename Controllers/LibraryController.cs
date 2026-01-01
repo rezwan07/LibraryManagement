@@ -32,7 +32,7 @@ namespace LibraryManagement.Controllers
         public IActionResult BorrowBook(int bookId, int memberId)
         {
             var success = _service.BorrowBook(bookId, memberId);
-            return success ? Ok() : BadRequest("No copies available");
+            return success ? Ok() : BadRequest("No copies available.");
         }
     }
 }

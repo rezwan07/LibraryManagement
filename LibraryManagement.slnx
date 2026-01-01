@@ -1,3 +1,7 @@
 <Solution>
+  <Project Path="../Database/Database.sqlproj" Id="80da405e-b7b4-4107-b941-875991836272">
+    <Build />
+    <Deploy />
+  </Project>
   <Project Path="LibraryManagement.csproj" />
 </Solution>
