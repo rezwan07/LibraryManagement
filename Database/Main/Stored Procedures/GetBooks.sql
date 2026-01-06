@@ -1,0 +1,6 @@
+﻿CREATE PROCEDURE Main.GetBooks
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SELECT * FROM Main.BookAvailability;
+END;
