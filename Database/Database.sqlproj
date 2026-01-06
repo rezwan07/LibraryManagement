@@ -72,4 +72,7 @@
     <Build Include="Main\Stored Procedures\BorrowBook.sql" />
     <Build Include="Main\Stored Procedures\GetBooks.sql" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="LibraryManagementDB.publish.xml" />
+  </ItemGroup>
 </Project>
